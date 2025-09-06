@@ -1,2 +1,2 @@
-# The-Golden-Code
+# The-Golden-Code EcoFinds Sustainable Second Hand Marketplace
 Create a minimum viable version of EcoFinds, including core user authentication and listing product. Teams are to submit a prototype that is functional and usable on mobile and desktop, by allowing users to register and log in; create and manage a basic listing of a product, including title, description, category, price, and at least 1 image placeholder; and view the listings with at least basic filtering and search functionality. The system needs to use efficient data structures in order to store the user and product data created, while providing a stable and responsive user experience.
